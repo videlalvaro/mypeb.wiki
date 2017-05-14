@@ -15,7 +15,8 @@ public function open($save_path, $session_name) {
 		}
 	} 
 	return $this->link; 
-}```
+}
+```
 
 There we use the function peb_connect that expects three parameters, the host to connect to, the Erlang secret cookie and an optional connection timeout. This function will return a resource identifier of the connection or false on failure. For our basic example we will define those three parameters as members of the class ErlangSessionHandler like this:
 
